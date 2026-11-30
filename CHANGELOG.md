@@ -1,3 +1,29 @@
+# [9.0.0-next.3](https://github.com/ionic-team/capacitor-haptics/compare/v9.0.0-next.2...v9.0.0-next.3) (2026-11-20)
+
+
+### Bug Fixes
+
+* **android:** avoid implicit parent project property lookup deprecated in Gradle 9 ([#46](https://github.com/ionic-team/capacitor-haptics/issues/46)) ([b027e03](https://github.com/ionic-team/capacitor-haptics/commit/b027e03a0961c702ad6261bf97ec7a53fb4c2388))
+
+# [9.0.0-next.2](https://github.com/ionic-team/capacitor-haptics/compare/v9.0.0-next.1...v9.0.0-next.2) (2026-11-06)
+
+
+### Bug Fixes
+
+* native android publishing compatibility with Gradle 9 / AGP 9 ([#43](https://github.com/ionic-team/capacitor-haptics/issues/43)) ([46ff089](https://github.com/ionic-team/capacitor-haptics/commit/46ff0890ee88cd87c29274285e900983dc955ec8))
+
+# [9.0.0-next.1](https://github.com/ionic-team/capacitor-haptics/compare/v8.0.2...v9.0.0-next.1) (2026-08-04)
+
+
+### Features
+
+* Bump major version to 9 ([#35](https://github.com/ionic-team/capacitor-haptics/issues/35)) ([7141b45](https://github.com/ionic-team/capacitor-haptics/commit/7141b45d233b5c2500441e7b76dba18528a53a2a))
+
+
+### BREAKING CHANGES
+
+* This version includes support for Capacitor 9, which requires a major version bump.
+
 ## [8.0.2](https://github.com/ionic-team/capacitor-haptics/compare/v8.0.1...v8.0.2) (2026-03-27)
 
 

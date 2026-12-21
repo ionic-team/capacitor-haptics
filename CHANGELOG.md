@@ -1,3 +1,10 @@
+## [8.0.3](https://github.com/ionic-team/capacitor-haptics/compare/v8.0.2...v8.0.3) (2026-12-21)
+
+
+### Bug Fixes
+
+* new blank 8.x release ([6c1543d](https://github.com/ionic-team/capacitor-haptics/commit/6c1543dff1748e82f0f48b202a76d00f808dcdcb))
+
 ## [8.0.2](https://github.com/ionic-team/capacitor-haptics/compare/v8.0.1...v8.0.2) (2026-03-27)
 
 
